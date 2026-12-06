@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "labio"
+version = "0.1.0"
+description = "Zero-GUI parsers for wet-lab instrument exports: GraphPad Prism, LightCycler DSF melt curves, Shimadzu HPLC & SNIP baselines, and EMF vector chromatograms."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+keywords = ["laboratory-automation", "hplc", "chromatography", "dsf", "graphpad-prism", "biochemistry"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Chemistry",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+labio = "labio.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["labio*"]
