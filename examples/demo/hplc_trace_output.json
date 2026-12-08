@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "file": "demo_hplc_ch1.txt",
+  "channel": 1,
+  "channels_avail": [
+    1
+  ],
+  "baseline_flattened": true,
+  "n_points": 601,
+  "t_min": 0.0,
+  "t_max": 15.0,
+  "peaks_rt_relheight": [
+    [
+      4.25,
+      1.0
+    ],
+    [
+      10.8,
+      0.398
+    ]
+  ]
+}

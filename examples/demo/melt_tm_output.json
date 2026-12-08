@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "unit": "Tm = trough(min) of -dF/dT in [35,75] C",
+  "results": [
+    {
+      "file": "demo_melt_curve.txt",
+      "tm_c": 54.4,
+      "trough_depth": -3.09484,
+      "n_well": 2
+    }
+  ]
+}

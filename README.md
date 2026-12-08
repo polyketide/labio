@@ -13,6 +13,21 @@ Local, **zero-GUI parsers for wet-lab instrument exports** (`numpy` + Python std
 
 *Generated offline by `labio.plot.write_labio_svg()`.*
 
+## Quick Demo (Input → Command → Output)
+
+| Step | Clickable sample file(s) | Format & contents |
+| :--- | :--- | :--- |
+| **Input** | [`examples/demo/demo_hplc_ch1.txt`](examples/demo/demo_hplc_ch1.txt) · [`examples/demo/demo_melt_curve.txt`](examples/demo/demo_melt_curve.txt) | Shimadzu LabSolutions PDA ASCII chromatogram export & LightCycler `-dF/dT` thermal-shift curve (`WT` vs stabilized variant) |
+| **Runner** | [`examples/demo/run_demo.sh`](examples/demo/run_demo.sh) | Reproducible zero-GUI parser pipeline |
+| **Output** | [`examples/demo/hplc_trace_output.json`](examples/demo/hplc_trace_output.json) · [`examples/demo/melt_tm_output.json`](examples/demo/melt_tm_output.json) | LLS-SNIP baseline-corrected HPLC peaks (`MAD S/N`) and parabolic trough `Tm` (`54.4 °C` → `61.8 °C`, ignoring `82.5 °C` edge spike) |
+
+```bash
+labio trace examples/demo/demo_hplc_ch1.txt > examples/demo/hplc_trace_output.json
+labio melt --lo 35 --hi 75 examples/demo/demo_melt_curve.txt > examples/demo/melt_tm_output.json
+```
+
+![labio CLI terminal run screenshot](examples/demo/terminal_demo.png)
+
 ## Install & verify
 
 ```bash
